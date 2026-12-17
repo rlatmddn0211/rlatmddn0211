@@ -19,7 +19,7 @@ Human-Centered Artificial Intelligence @ Sangmyung University
 
 **[PhytoAssist: Image-Based Watering Decision Support for Indoor Plants and the Effect of Evaluation Protocol on Irrigation-Treatment Classification](https://github.com/rlatmddn0211/PhytoAssist/blob/main/paper/sensors-26-07975.pdf)**  
 Co-first author, *Sensors* (MDPI) 26(24), 7975 (2026)
-Special Issue - Computer Vision and Pattern Recognition for Advanced Smart Agriculture Solutions—Second Edition (https://www.mdpi.com/journal/sensors/special_issues/57UKF691SS)
+Special Issue - *Computer Vision and Pattern Recognition for Advanced Smart Agriculture Solutions* — Second Edition (https://www.mdpi.com/journal/sensors/special_issues/57UKF691SS)
 
 [Paper](https://github.com/rlatmddn0211/PhytoAssist/blob/main/paper/sensors-26-07975.pdf) · [Publisher](https://www.mdpi.com/1424-8220/26/24/7975) · [Evaluation code](https://github.com/rlatmddn0211/PhytoAssist/tree/main/reproducibility)
 
