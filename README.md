@@ -10,7 +10,7 @@ Human-Centered Artificial Intelligence @ Sangmyung University
 - Robotic Manipulation
 - Continual Learning
 - Computer Vision
-- - Model Evaluation and Generalization
+- Model Evaluation and Generalization
 
 **[Portfolio](https://universal-citron-8cd.notion.site/Portfolio-57609fa3625183daa0e2015c27a93ac8) · [Blog](https://rlatmddn0211.github.io/) · [Email](mailto:rlatmddn0211@gmail.com)**
 
