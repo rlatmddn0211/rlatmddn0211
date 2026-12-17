@@ -1,9 +1,16 @@
 # Seung Woo Kim 김승우
 
-**Robot Learning Engineer**  
-[Portfolio](https://universal-citron-8cd.notion.site/Portfolio-57609fa3625183daa0e2015c27a93ac8) · [Technical blog](https://rlatmddn0211.github.io/) · [PhytoAssist paper (PDF)](https://github.com/rlatmddn0211/PhytoAssist/blob/main/paper/sensors-26-07975.pdf) · [Email](mailto:rlatmddn0211@gmail.com)
+Undergraduate Researcher @ MIMIC Lab, Sogang University  
+Human-Centered Artificial Intelligence @ Sangmyung University
 
-I train robot policies in simulation and test which skills survive further training. At Sogang University’s MIMIC Lab, I study how robots learn manipulation tasks from sparse rewards.
+**Research Interests**
+
+- Robot Learning
+- Reinforcement Learning
+- Robotic Manipulation
+- Continual Learning
+
+**[Portfolio](https://universal-citron-8cd.notion.site/Portfolio-57609fa3625183daa0e2015c27a93ac8) · [Blog](https://rlatmddn0211.github.io/) · [Email](mailto:rlatmddn0211@gmail.com)**
 
 <details>
 <summary><strong>Publications and Presentations</strong></summary>
