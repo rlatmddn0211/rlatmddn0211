@@ -1,6 +1,6 @@
 # Seung Woo Kim 김승우
 
-Undergraduate Researcher @ MIMIC Lab, Sogang University  
+Undergraduate Researcher @ Sogang University  
 Human-Centered Artificial Intelligence @ Sangmyung University
 
 **Research Interests**
