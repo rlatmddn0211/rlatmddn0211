@@ -58,14 +58,6 @@ I tested YOLO on items photographed at SM@COSSTHON and proposed using CLIP to co
 </details>
 
 <details>
-<summary><strong>Honors and Awards</strong></summary>
-
-**3rd place, Product Price Prediction Competition** · Bamboo AI Club, Sangmyung University · Dec 2025  
-I used product names and images to predict prices in the club’s internal competition hosted on Kaggle.
-
-</details>
-
-<details>
 <summary><strong>Certifications and English Proficiency</strong></summary>
 
 | Credential | Qualification or score | Date |
