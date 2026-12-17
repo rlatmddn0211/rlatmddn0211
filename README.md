@@ -11,8 +11,6 @@ I train robot policies in simulation and test which skills survive further train
 **[PhytoAssist: Image-Based Watering Decision Support for Indoor Plants and the Effect of Evaluation Protocol on Irrigation-Treatment Classification](https://github.com/rlatmddn0211/PhytoAssist/blob/main/paper/sensors-26-07975.pdf)**  
 Co-first author, *Sensors* 26(24), 7975 (2026)
 
-I helped design the evaluation and analyzed how well image classifiers transferred to new locations. On the same 24,705 plant photos, irrigation-treatment accuracy was 95.63% with random image splits and 40.40% when we held out entire locations.
-
 [Paper](https://github.com/rlatmddn0211/PhytoAssist/blob/main/paper/sensors-26-07975.pdf) · [Publisher](https://www.mdpi.com/1424-8220/26/24/7975) · [Evaluation code](https://github.com/rlatmddn0211/PhytoAssist/tree/main/reproducibility)
 
 **[RLonaldo: Training a Humanoid to Kick in MuJoCo](https://universal-citron-8cd.notion.site/3b109fa3625180a99bbef263c751e1e0)**  
