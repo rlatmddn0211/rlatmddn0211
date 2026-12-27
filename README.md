@@ -71,12 +71,12 @@ I tested YOLO on items photographed at SM@COSSTHON and proposed using CLIP to co
 <details>
 <summary><strong>Certifications and English Proficiency</strong></summary>
 
-| Credential | Qualification or score | Date |
-| --- | --- | --- |
-| 정보처리기사 | Engineer Information Processing | Dec 2026 |
-| ADsP | Advanced Data Analytics Semi-Professional (데이터분석 준전문가) | Sep 2025 |
-| OPIc English | Intermediate High (IH) | Oct 2025 |
-| TOEIC | 855 / 990 | Mar 2026 |
+| Credential | Qualification or score |
+| --- | --- |
+| 정보처리기사 | Engineer Information Processing |
+| ADsP | Advanced Data Analytics Semi-Professional (데이터분석 준전문가) |
+| OPIc English | Intermediate High (IH) |
+| TOEIC | 855 / 990 |
 
 </details>
 
