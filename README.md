@@ -46,9 +46,9 @@ Bachelor’s degree in progress, GPA 4.17/4.50
 <details>
 <summary><strong>Selected Projects</strong></summary>
 
-**[Practice Allocation](https://github.com/rlatmddn0211/practice_allocation)**  (강화학습 정책의 추가 학습에 따른 기존 수행 능력 변화 분석)
+**[Practice Allocation](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets)**  (강화학습 정책의 추가 학습에 따른 기존 수행 능력 변화 분석)
 I tracked the same evaluation cases before and after 32,000 additional training steps in Meta-World. In one experiment, the success rate stayed at **35.80%**. Of 2,000 paired evaluations, 73 switched from success to failure and 73 went the other way.  
-[Training code](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/66_retention_intervention_queue_v1/retention_learning.py#L319-L337) · [Results](https://github.com/rlatmddn0211/practice_allocation/blob/main/06_retention_interventions/68_retention_intervention_result_review_v1/results/20261028T072607Z_review_323af171/report_ko.md) · [Write-up in Korean](https://rlatmddn0211.github.io/posts/robot-policy-retention/)
+[Training code](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/66_retention_intervention_queue_v1/retention_learning.py#L319-L337) · [Results](https://github.com/rlatmddn0211/Robot-Learning-under-Limited-Practice-Budgets/blob/main/archive/06_retention_interventions/68_retention_intervention_result_review_v1/results/20261028T072607Z_review_323af171/report_ko.md) · [Write-up in Korean](https://rlatmddn0211.github.io/posts/robot-policy-retention/)
 
 **[RLonaldo](https://github.com/rlatmddn0211/Reinforcement-Learning-Project)**  (강화학습 기반 휴머노이드 로봇의 축구 킥 동작 학습)
 I led a team training a Booster T1 humanoid in MuJoCo. We taught it to stand before training it to kick. The PPO policy kicked the ball forward but lost its balance afterward.  
